@@ -1,0 +1,153 @@
+{
+ "npm": {
+  "repos": 441,
+  "scored": 379,
+  "age_median": 10,
+  "age_p90": 31,
+  "age_over_30": 51,
+  "age_over_90": 10,
+  "age_over_180": 3,
+  "with_commit_info": 378,
+  "unchanged_since_scan": 311,
+  "commits_median": 0.0,
+  "commits_over_50": 5,
+  "weak": 226,
+  "weak_over_90": 0,
+  "archived": 8,
+  "versions_scored": 594,
+  "versions_published_after_scan": 76
+ },
+ "pypi": {
+  "repos": 42,
+  "scored": 35,
+  "age_median": 10,
+  "age_p90": 17,
+  "age_over_30": 1,
+  "age_over_90": 0,
+  "age_over_180": 0,
+  "with_commit_info": 35,
+  "unchanged_since_scan": 19,
+  "commits_median": 0,
+  "commits_over_50": 3,
+  "weak": 1,
+  "weak_over_90": 0,
+  "archived": 0,
+  "versions_scored": 36,
+  "versions_published_after_scan": 1
+ },
+ "casing": {
+  "repos": 483,
+  "naive_found": 376,
+  "best_found": 414,
+  "false_missing": [
+   "3rd-eden/enabled",
+   "3rd-eden/fn.name",
+   "3rd-eden/kuler",
+   "3rd-eden/one-time",
+   "3rd-eden/text-hex",
+   "bridgear/safe-stable-stringify",
+   "brightspace/node-ecdsa-sig-formatter",
+   "chalker/safer-buffer",
+   "definitelytyped/definitelytyped",
+   "es-shims/array.prototype.findlast",
+   "es-shims/array.prototype.flat",
+   "es-shims/array.prototype.flatmap",
+   "es-shims/function.prototype.name",
+   "es-shims/object.entries",
+   "es-shims/object.fromentries",
+   "es-shims/object.values",
+   "es-shims/reflect.getprototypeof",
+   "es-shims/regexp.prototype.flags",
+   "es-shims/string.prototype.matchall",
+   "es-shims/string.prototype.trim",
+   "es-shims/string.prototype.trimend",
+   "es-shims/string.prototype.trimstart",
+   "jimmywarting/formdata",
+   "ljharb/system.global",
+   "mathiasbynens/string.prototype.repeat",
+   "mattiasbuelens/web-streams-polyfill",
+   "microsoft/typescript",
+   "python-pillow/pillow",
+   "raynos/for-each",
+   "raynos/function-bind",
+   "rich-harris/estree-walker",
+   "richienb/char-regex",
+   "ryanzim/universalify",
+   "simenb/collect-v8-coverage",
+   "tehshrike/deepmerge",
+   "tootallnate/node-data-uri-to-buffer",
+   "tootallnate/util-deprecate",
+   "webreflection/html-escaper"
+  ],
+  "stale": [
+   [
+    "fb55/domelementtype",
+    1578,
+    3,
+    6.7,
+    4.8
+   ],
+   [
+    "fb55/domhandler",
+    1578,
+    3,
+    6.8,
+    6.6
+   ],
+   [
+    "fb55/domutils",
+    1578,
+    3,
+    6.8,
+    6.2
+   ],
+   [
+    "microsoft/tslib",
+    1578,
+    10,
+    5.5,
+    8.1
+   ],
+   [
+    "qix-/color",
+    1578,
+    10,
+    4.1,
+    3.1
+   ],
+   [
+    "qix-/color-convert",
+    1578,
+    10,
+    4.4,
+    3.3
+   ],
+   [
+    "qix-/color-string",
+    1578,
+    10,
+    4.1,
+    3.4
+   ],
+   [
+    "reactivex/rxjs",
+    1578,
+    5,
+    6.5,
+    7.4
+   ],
+   [
+    "rich-harris/magic-string",
+    1578,
+    10,
+    5.2,
+    5.6
+   ]
+  ],
+  "weak_label_flips": [
+   "qix-/color",
+   "qix-/color-convert",
+   "qix-/color-string"
+  ]
+ }
+}

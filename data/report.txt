@@ -1,0 +1,80 @@
+collected 2026-12-10T11:11:56+00:00
+
+## npm
+repos with a Scorecard result: 379/441 (86%)
+scan age in days: median 10, p90 31
+  older than 30 days:  51/379 (13%)
+  older than 90 days:  10/379 (3%)
+  older than 180 days: 3/379 (1%)
+commits on the default branch since the scanned commit (median 0.0):
+  none:     311/378 (82%)
+  over 50:  5/378 (1%)
+weak repos (overall < 4) older than 90 days: 0/226 (0%)
+archived repos with a result: 8
+dependency versions published after their repo was scanned: 76/594 (13%)
+
+## pypi
+repos with a Scorecard result: 35/42 (83%)
+scan age in days: median 10, p90 17
+  older than 30 days:  1/35 (3%)
+  older than 90 days:  0/35 (0%)
+  older than 180 days: 0/35 (0%)
+commits on the default branch since the scanned commit (median 0):
+  none:     19/35 (54%)
+  over 50:  3/35 (9%)
+weak repos (overall < 4) older than 90 days: 0/1 (0%)
+archived repos with a result: 0
+dependency versions published after their repo was scanned: 1/36 (3%)
+
+## repo name casing (lower-case lookup vs freshest spelling)
+repos with a result: 376/483 lower-case, 414/483 best spelling
+404 on lower case but scored under another spelling: 38
+  3rd-eden/enabled
+  3rd-eden/fn.name
+  3rd-eden/kuler
+  3rd-eden/one-time
+  3rd-eden/text-hex
+  bridgear/safe-stable-stringify
+  brightspace/node-ecdsa-sig-formatter
+  chalker/safer-buffer
+  definitelytyped/definitelytyped
+  es-shims/array.prototype.findlast
+  es-shims/array.prototype.flat
+  es-shims/array.prototype.flatmap
+  es-shims/function.prototype.name
+  es-shims/object.entries
+  es-shims/object.fromentries
+  es-shims/object.values
+  es-shims/reflect.getprototypeof
+  es-shims/regexp.prototype.flags
+  es-shims/string.prototype.matchall
+  es-shims/string.prototype.trim
+  es-shims/string.prototype.trimend
+  es-shims/string.prototype.trimstart
+  jimmywarting/formdata
+  ljharb/system.global
+  mathiasbynens/string.prototype.repeat
+  mattiasbuelens/web-streams-polyfill
+  microsoft/typescript
+  python-pillow/pillow
+  raynos/for-each
+  raynos/function-bind
+  rich-harris/estree-walker
+  richienb/char-regex
+  ryanzim/universalify
+  simenb/collect-v8-coverage
+  tehshrike/deepmerge
+  tootallnate/node-data-uri-to-buffer
+  tootallnate/util-deprecate
+  webreflection/html-escaper
+lower-case result more than 30 days older than the freshest: 9
+  fb55/domelementtype: 1578 days old, score 6.7  vs  3 days, score 4.8
+  fb55/domhandler: 1578 days old, score 6.8  vs  3 days, score 6.6
+  fb55/domutils: 1578 days old, score 6.8  vs  3 days, score 6.2
+  microsoft/tslib: 1578 days old, score 5.5  vs  10 days, score 8.1
+  qix-/color: 1578 days old, score 4.1  vs  10 days, score 3.1
+  qix-/color-convert: 1578 days old, score 4.4  vs  10 days, score 3.3
+  qix-/color-string: 1578 days old, score 4.1  vs  10 days, score 3.4
+  reactivex/rxjs: 1578 days old, score 6.5  vs  5 days, score 7.4
+  rich-harris/magic-string: 1578 days old, score 5.2  vs  10 days, score 5.6
+weak label (< 4) changes with the spelling: ['qix-/color', 'qix-/color-convert', 'qix-/color-string']
